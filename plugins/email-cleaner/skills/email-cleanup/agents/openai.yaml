@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email Cleanup"
+  short_description: "Review email domains and create future cleanup rules"
+  default_prompt: "Review my last 60 days of email and help me block unwanted domains"

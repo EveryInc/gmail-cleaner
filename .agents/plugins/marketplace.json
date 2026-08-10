@@ -1,0 +1,20 @@
+{
+  "name": "email-cleaner",
+  "interface": {
+    "displayName": "Email Cleaner"
+  },
+  "plugins": [
+    {
+      "name": "email-cleaner",
+      "source": {
+        "source": "local",
+        "path": "./plugins/email-cleaner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

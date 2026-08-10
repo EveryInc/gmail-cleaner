@@ -1,0 +1,14 @@
+{
+  "name": "@everyinc/email-cleaner-runtime",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Runtime dependencies for the portable Email Cleaner agent plugin",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "imapflow": "1.6.6",
+    "tldts": "7.4.10"
+  },
+  "license": "MIT"
+}

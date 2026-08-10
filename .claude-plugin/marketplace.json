@@ -1,0 +1,14 @@
+{
+  "name": "email-cleaner",
+  "owner": {
+    "name": "Every"
+  },
+  "description": "Provider-neutral email cleanup tools for AI agents",
+  "plugins": [
+    {
+      "name": "email-cleaner",
+      "source": "./plugins/email-cleaner",
+      "description": "Provider-neutral email review and future-mail cleanup"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "email-cleaner",
+  "version": "0.2.0",
+  "description": "Provider-neutral email review and future-mail cleanup for AI agents",
+  "author": {
+    "name": "Every",
+    "url": "https://every.to/"
+  },
+  "homepage": "https://github.com/EveryInc/email-cleaner",
+  "repository": "https://github.com/EveryInc/email-cleaner",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "claude",
+    "codex",
+    "email",
+    "gmail",
+    "imap",
+    "inbox-zero",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Email Cleaner",
+    "shortDescription": "Review email domains and create future cleanup rules",
+    "longDescription": "Email Cleaner inventories recent unread mail through a native connector or IMAP, opens a private keyboard-first review deck, and exports reviewable provider-specific cleanup rules.",
+    "developerName": "Every",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/EveryInc/email-cleaner",
+    "privacyPolicyURL": "https://every.to/legal",
+    "termsOfServiceURL": "https://every.to/legal",
+    "defaultPrompt": [
+      "Review my last 60 days of email and create future cleanup rules",
+      "Open my email domain review deck",
+      "Export my reviewed email cleanup decisions"
+    ],
+    "brandColor": "#E63F2F"
+  },
+  "apps": "./.app.json"
+}

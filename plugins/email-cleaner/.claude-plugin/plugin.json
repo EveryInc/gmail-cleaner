@@ -1,0 +1,13 @@
+{
+  "name": "email-cleaner",
+  "version": "0.2.0",
+  "description": "Provider-neutral email review and future-mail cleanup for AI agents",
+  "author": {
+    "name": "Every",
+    "url": "https://every.to/"
+  },
+  "homepage": "https://github.com/EveryInc/email-cleaner",
+  "repository": "https://github.com/EveryInc/email-cleaner",
+  "license": "MIT",
+  "keywords": ["email", "imap", "inbox-zero", "productivity"]
+}

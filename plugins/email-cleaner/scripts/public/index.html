@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Email Cleaner</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="masthead">
+    <div class="brand"><span class="stamp">EC</span><div><strong>MAILROOM</strong><small>EMAIL CLEANER / LOCAL ONLY</small></div></div>
+    <div class="progress-cluster">
+      <div class="progress-copy"><span id="reviewedCount">0 reviewed</span><span id="remainingCount">— remaining</span></div>
+      <div class="progress-track"><i id="progressBar"></i></div>
+    </div>
+    <button class="quiet-button" id="helpButton"><kbd>?</kbd> Keys</button>
+  </header>
+
+  <main>
+    <aside class="rail left-rail">
+      <div class="rail-label">VIEW</div>
+      <button class="filter active" data-filter="unreviewed"><span>Unreviewed</span><b id="unreviewedBadge">—</b></button>
+      <button class="filter" data-filter="all"><span>All domains</span><b id="allBadge">—</b></button>
+      <button class="filter" data-filter="decided"><span>Decided</span><b id="decidedBadge">0</b></button>
+      <label class="search-box"><span>/</span><input id="search" type="search" placeholder="Find domain" autocomplete="off"></label>
+      <div class="rail-note">Private metadata and decisions stay in this local workspace.</div>
+    </aside>
+
+    <section class="deck" aria-live="polite">
+      <div class="sequence"><span id="position">001</span><i></i><span id="totalPosition">—</span></div>
+      <article class="sender-card" id="senderCard">
+        <div class="card-topline">
+          <div class="volume"><strong id="allMailCount">0</strong><span>unread<br>in window</span></div>
+          <div class="inbox-volume"><b id="inboxCount">0</b> still in Inbox</div>
+          <div class="recommendation">YOUR DECISION</div>
+        </div>
+        <div class="identity">
+          <div class="eyebrow">ROOT DOMAIN</div>
+          <h1 id="address">Loading…</h1>
+          <p id="displayName"></p>
+        </div>
+        <div class="address-roster">
+          <div class="eyebrow">OBSERVED EXACT SENDERS</div>
+          <div id="addresses"></div>
+        </div>
+        <div class="exception-box">
+          <label for="exceptionText">DON'T BLOCK FROM THIS DOMAIN <span>OPTIONAL</span></label>
+          <textarea id="exceptionText" rows="3" placeholder="Plain English is fine — e.g. “Keep receipts and password resets.”"></textarea>
+          <div class="note-meta"><span id="noteStatus">Autosaves as you type</span><span><kbd>⌘</kbd> + <kbd>Enter</kbd> finish</span></div>
+        </div>
+        <div class="evidence">
+          <div class="eyebrow">REPRESENTATIVE SUBJECTS</div>
+          <ol id="subjects"></ol>
+        </div>
+        <div class="decision-status" id="decisionStatus"><span>NO DECISION</span><small>Press B to block or S to skip</small></div>
+        <div class="empty" id="emptyState">
+          <div class="eyebrow" id="emptyEyebrow">QUEUE CLEAR</div>
+          <h1 id="emptyTitle">Every domain is reviewed.</h1>
+          <p id="emptyCopy">Return to your AI and say you finished reviewing.</p>
+        </div>
+      </article>
+      <div class="navigation"><span><kbd>J</kbd> next</span><span><kbd>K</kbd> previous</span><span><kbd>Z</kbd> undo</span><span><kbd>F</kbd> view</span></div>
+    </section>
+
+    <aside class="rail action-rail">
+      <div class="rail-label">DECIDE</div>
+      <button class="action block" data-action="block"><kbd>B</kbd><span><b>Block domain</b><small>future mail → Trash</small></span></button>
+      <button class="action skip" data-action="skip"><kbd>S</kbd><span><b>Skip domain</b><small>do nothing</small></span></button>
+      <div class="scope-copy">
+        <p><strong>Block</strong> adds this root domain to the filter export.</p>
+        <p><strong>Skip</strong> leaves the domain untouched.</p>
+      </div>
+    </aside>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <dialog id="helpDialog" class="help-dialog">
+    <div class="dialog-header"><div><div class="eyebrow">KEYBOARD MAP</div><h2>Review without the mouse.</h2></div></div>
+    <div class="key-grid">
+      <div><kbd>B</kbd><span>Block this root domain</span></div><div><kbd>S</kbd><span>Skip and do nothing</span></div>
+      <div><kbd>Z</kbd><span>Undo last decision</span></div><div><kbd>F</kbd><span>Change view</span></div>
+      <div><kbd>J / K</kbd><span>Next / previous</span></div><div><kbd>/</kbd><span>Search</span></div>
+    </div>
+    <button class="confirm" id="closeHelp">Got it</button>
+  </dialog>
+  <script src="/app.js"></script>
+</body>
+</html>
